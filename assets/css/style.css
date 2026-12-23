@@ -1183,7 +1183,7 @@ APP SHOWCASE SECTION
 	.login-modal .tp-logo { max-width: 140px; }
 	.login-modal .tp-right { padding: 40px 24px 30px; }
 	.login-modal .form-btn-wrap { padding-top: 40px; }
-	.form_style .iti__country-list { min-width: 210px;}
+	/* .form_style .iti__country-list { min-width: 210px;} */
 }
 @media (max-width:575px) {
 
