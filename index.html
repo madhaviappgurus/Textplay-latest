@@ -134,7 +134,7 @@
 
                                         <div class="tp-phone number-main">
                                             <div class="tp-country phone-number-container">
-                                                <input id="phone" type="tel" placeholder="Enter Mobile Number" class="form-control border w-100">
+                                                <input id="phone" type="tel" inputmode="numeric" placeholder="Enter Mobile Number" class="form-control border w-100" pattern="[0-9]{10}" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
                                             </div>
                                             <!-- <div class="tp-country phone-number-container">
                                                 <span class="tp-flag"></span>
