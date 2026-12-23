@@ -1102,24 +1102,20 @@ APP SHOWCASE SECTION
 
 /* Form */
 .form_style .form-label { font-size: 14px; color: #C0C0C9; font-weight: 400; }
-/* .form_style .tp-phone { display: flex; align-items: center; background: #131825; border: 1px solid #262c3a; border-radius: 10px; padding: 0 16px; } */
 .form_style .tp-phone:focus-within { border-color: #19e68c; }
-.form_style .tp-phone input[type="tel"] {width: 100%; flex: 1; min-width: 0; background: #131825; border: 1px solid #262c3a !important; outline: 0; color: #fff; font-size: 14px; padding: 6px 6px 6px 12px; height: 56px; }
+.form_style .tp-phone input[type="tel"] { width: 100%; flex: 1; min-width: 0; background: #131825; border: 1px solid #262c3a !important; outline: 0; color: #fff; font-size: 14px; padding: 6px 6px 6px 12px; height: 56px; }
 .form_style .tp-phone input::placeholder { color: #69697F; }
-.phone-number-container .iti {width: 100%;}
-.form_style .tp-phone input[type="tel"]:focus-within, .form_style .tp-phone input[type="tel"]:focus{border-color: #19e68c !important;}
-.form_style .iti__dial-code {color: #C0C0C9;}
-.form_style .iti__country-list{ box-shadow: 0px 0px 10px 0px rgba(7, 233, 146, 0.25); background-color: #151B29; border-color: #2B2B49; margin: 6px 0 0 -1px; border-radius: 8px;}
-.form_style .iti__country-name {display: none;}
-.form_style .iti__country{padding: 6px 16px;}
-.form_style .iti__country.iti__highlight, .form_style .iti__country:hover {
-    background-color: rgba(105, 105, 127, 0.1);
-}
+.phone-number-container .iti { width: 100%; }
+.form_style .tp-phone input[type="tel"]:focus-within, .form_style .tp-phone input[type="tel"]:focus { border-color: #19e68c !important; }
+.form_style .iti__dial-code { color: #C0C0C9; }
+.form_style .iti__country-list { box-shadow: 0px 0px 10px 0px rgba(7, 233, 146, 0.25); background-color: #151B29; border-color: #2B2B49; margin: 6px 0 0 -1px; border-radius: 8px; }
+.form_style .iti__country-name { display: none; }
+.form_style .iti__country { padding: 6px 16px; }
+.form_style .iti__country.iti__highlight, .form_style .iti__country:hover { background-color: rgba(105, 105, 127, 0.1); }
 
 /* Country select */
-/* .form_style .tp-country { display: flex; align-items: center; gap: 6px; border-right: 1px solid #2b3140; padding-right: 8px; } */
+
 .form_style .tp-flag { width: 20px; height: 14px; background: url("https://flagcdn.com/w40/au.png") center / cover; }
-/* .form_style .tp-country:has(option[value="+64"]:checked) .tp-flag { background-image: url("https://flagcdn.com/w40/nz.png"); } */
 .form_style .tp-select { background: transparent; border: 0; outline: 0; color: #a9adb7; font-size: 14px; cursor: pointer; }
 .form_style .tp-select option { background: #151a25; color: #fff; }
 
@@ -1141,6 +1137,22 @@ APP SHOWCASE SECTION
 .login-modal .tp-input::placeholder { color: #69697F; }
 .login-modal .tp-input:focus { border-color: #19e68c; }
 .form_style .text-danger { color: #dc3545 !important; font-size: 14px !important; margin-top: 8px !important; display: inline-block; }
+
+/* Sign out modal */
+.common_modal.modal_main .modal-dialog { max-width: 530px; }
+.common_modal.modal_main .modal-content { padding: 30px; }
+.common_modal.modal_main .modal-title { font-size: 22px; }
+.common_modal.modal_main .modal-content p { color: #C0C0C9; font-weight: 300; font-size: 18px; }
+.common_modal.modal_main .modal-header { border: none; padding: 0; }
+.common_modal.modal_main .modal-footer { display: block; border: none; padding: 40px 0 0; }
+.common_modal.modal_main .modal-footer .form-btn-wrap { display: flex; align-items: center; display: flex; align-items: center; gap: 10px; margin: 0; }
+.common_modal.modal_main .modal-footer .form-btn-wrap .btn { font-size: 18px; line-height: 1.2; }
+.signout .modal-header { flex-direction: column; gap: 12px; }
+.signout .modal-content { text-align: center; justify-content: center; }
+.signout .modal-body { padding: 0; }
+.btn.cancle_btn { border-radius: 50px; background-color: #2B2B49; border-color: #2B2B49; }
+.btn.cancle_btn:hover { color: #07E992; }
+.btn.cancle_btn:hover::after { background: #06333F; }
 @media (max-width:1800px) {
 	.login-modal .tp-logo { max-width: 150px; }
 	.login-modal .tp-btn { padding: 12px 30px; font-size: 16px; }
@@ -1157,23 +1169,19 @@ APP SHOWCASE SECTION
 	.login-modal .tp-right h3 { font-size: 24px; }
 	.login-modal .tp-right .tp-sub { font-size: 14px; }
 	.form_style .tp-terms input { width: 16px; height: 16px; border-radius: 3px; }
-	/* .form_style .tp-phone input[type='http://www.w3.org/2000/svg'] { height: 50px; } */
 	.code-input { max-width: 50px; height: 50px; font-size: 14px; border-radius: 8px; -webkit-border-radius: 8px; -moz-border-radius: 8px; -ms-border-radius: 8px; -o-border-radius: 8px; }
 	.login-modal .tp-input { padding: 14px; height: 50px; border-radius: 6px; }
-	/* .form_style .tp-phone { border-radius: 8px; padding: 0 14px; } */
+
 	.tp-icon { max-width: 60px; }
 }
 @media (max-width:1199px) {
 	.h-login-btn { padding: 8px 30px 8px; font-size: 14px; }
 	.login-modal .tp-btn { padding: 10px 30px; }
 	.login-modal .tp-input { padding: 10px 14px; height: 46px; }
-	/* .form_style .tp-phone input[type='0 0 20 20'] { height: 46px; } */
 	.code-input { max-width: 46px; height: 46px; }
 }
 @media (max-width:991px) {
 	.btn.h-login-btn { margin: 0 20px 0 0; min-width: 100px; width: auto; padding: 8px 20px; line-height: normal; }
-
-	/* .h-login-btn { min-width: 180px; padding: 10px 30px 10px; font-size: 16px; margin: 10px 0 0; line-height: 1.2; } */
 	.login-modal .tp-right h3 { font-size: 22px; }
 	.login-modal .tp-let-title h2 { font-size: 24px; }
 	.login-modal .tp-logo { max-width: 130px; }
@@ -1187,11 +1195,17 @@ APP SHOWCASE SECTION
 	.login-modal .tp-logo { max-width: 140px; }
 	.login-modal .tp-right { padding: 40px 24px 30px; }
 	.login-modal .form-btn-wrap { padding-top: 40px; }
-	.form_style .iti__country { min-width: 90px;}
+	.form_style .iti__country { min-width: 90px; }
+
+	/* common modal */
+	.common_modal.modal_main .modal-content { padding: 24px 16px; }
+	.common_modal.modal_main .modal-footer { padding: 30px 0 0; }
+	.common_modal.modal_main .modal-footer .form-btn-wrap .btn { font-size: 16px; padding: 14px 16px; }
+	.common_modal.modal_main .modal-content p { font-size: 16px; }
+	.common_modal .logouticon { max-width: 80px; }
 }
 @media (max-width:575px) {
 
-	/* .h-login-btn { width: 100%; margin: 10px 40px 0; } */
 	.modal_main .modal-dialog { padding: 0 16px; }
 	.login-modal .tp-logo { max-width: 130px; }
 	.tp-logo-mobile { padding: 22px 16px 0; }
@@ -1204,4 +1218,6 @@ APP SHOWCASE SECTION
 }
 @media (max-width:360px) {
 	.code-input { max-width: 34px; height: 34px; border-radius: 6px; margin-right: 6px; }
+	.common_modal.modal_main .modal-footer .form-btn-wrap { flex-wrap: wrap; }
+	.common_modal.modal_main .modal-footer .form-btn-wrap .btn { padding: 12px 16px; }
 }
