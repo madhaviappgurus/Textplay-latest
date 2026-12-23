@@ -1441,6 +1441,13 @@
         onlyCountries: ["au", "nz"], // ONLY Australia and New Zealand
         preferredCountries: [],
     });
+
+    // Keep dropdown below the input on mobile (same as desktop)
+    if (iti.d.dropdownContainer === document.body) {
+        iti.d.dropdownContainer = null;
+        iti.k.appendChild(iti.m);
+        document.body.classList.remove("iti-mobile");
+    }
 </script>
 
 </html>
