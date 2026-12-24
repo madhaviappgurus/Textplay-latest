@@ -20,6 +20,8 @@
     <link rel="stylesheet" type="text/css" href="assets/css/intlTelInput.css">
     <link rel="stylesheet" type="text/css" href="./assets/css/style.css">
     <link rel="stylesheet" type="text/css" href="./assets/css/media.css">
+    <link rel="stylesheet" type="text/css" href="./assets/css/custom-style.css">
+
 
     <!-- =================== /WEB CSS EOC ==================== -->
 
@@ -43,9 +45,136 @@
                                 <div class="header-inner d-flex">
                                     
                                     <div class="header-right">
-                                        <div class="d-flex justify-content-end">
+                                        <div class="mobile-view-btns d-flex justify-content-end">
 
-                                            <button class="btn btn-border green-fill h-login-btn d-inline-block d-lg-none" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+                                            <!-- <button class="btn btn-border green-fill h-login-btn d-inline-block d-lg-none" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button> -->
+                                            <!-- After login user profile dropdown -->  
+                                            <li class="ha-dropdown-main ad-dropdown-main nav-item dropdown d-inline-block d-lg-none">
+                                                <a class="ha-dropdown-click dropdown-toggle" href="#" id="userDropdown" role="button"
+                                                    data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                                                    <div class="user-menu">
+                                                        <div class="h-userprofileicon">
+                                                            <!-- <span>jh</span> -->
+                                                            <span class="profile_icon d-inline-flex">
+                                                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                    <path d="M9 9C9.89002 9 10.76 8.73608 11.5001 8.24162C12.2401 7.74715 12.8169 7.04434 13.1575 6.22208C13.4981 5.39981 13.5872 4.49501 13.4135 3.6221C13.2399 2.74918 12.8113 1.94736 12.182 1.31802C11.5526 0.688685 10.7508 0.260102 9.87791 0.0864683C9.00499 -0.0871652 8.10019 0.00194979 7.27792 0.342544C6.45566 0.683138 5.75285 1.25991 5.25839 1.99994C4.76392 2.73996 4.5 3.60999 4.5 4.5C4.50119 5.69311 4.97568 6.83701 5.81934 7.68067C6.66299 8.52432 7.80689 8.99881 9 9ZM9 1.5C9.59334 1.5 10.1734 1.67595 10.6667 2.00559C11.1601 2.33524 11.5446 2.80377 11.7716 3.35195C11.9987 3.90013 12.0581 4.50333 11.9424 5.08527C11.8266 5.66722 11.5409 6.20177 11.1213 6.62132C10.7018 7.04088 10.1672 7.3266 9.58527 7.44236C9.00333 7.55811 8.40013 7.4987 7.85195 7.27164C7.30377 7.04458 6.83524 6.66006 6.50559 6.16671C6.17595 5.67337 6 5.09335 6 4.5C6 3.70435 6.31607 2.94129 6.87868 2.37868C7.44129 1.81607 8.20435 1.5 9 1.5Z" fill="#050529"/>
+                                                                    <path d="M9.00098 10.4994C7.21137 10.5014 5.49564 11.2132 4.2302 12.4786C2.96476 13.7441 2.25296 15.4598 2.25098 17.2494C2.25098 17.4483 2.32999 17.6391 2.47065 17.7797C2.6113 17.9204 2.80206 17.9994 3.00098 17.9994C3.19989 17.9994 3.39065 17.9204 3.53131 17.7797C3.67196 17.6391 3.75098 17.4483 3.75098 17.2494C3.75098 15.857 4.3041 14.5216 5.28867 13.5371C6.27323 12.5525 7.60859 11.9994 9.00098 11.9994C10.3934 11.9994 11.7287 12.5525 12.7133 13.5371C13.6979 14.5216 14.251 15.857 14.251 17.2494C14.251 17.4483 14.33 17.6391 14.4706 17.7797C14.6113 17.9204 14.8021 17.9994 15.001 17.9994C15.1999 17.9994 15.3907 17.9204 15.5313 17.7797C15.672 17.6391 15.751 17.4483 15.751 17.2494C15.749 15.4598 15.0372 13.7441 13.7718 12.4786C12.5063 11.2132 10.7906 10.5014 9.00098 10.4994Z" fill="#050529"/>
+                                                                </svg>
+                                                            </span>
+                                                            <!-- <img src="https://uifaces.co/category/human" alt="#"> -->
+                                                        </div>
+                                                        <div class="h-admin-info d-none d-lg-flex">
+                                                            <span class="ellipsis-1">Jon Hardy</span>
+                                                            <span>+61 521 412 950</span>
+                                                        </div>
+                                                    </div>
+                                                </a>
+                                                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                                                    <li>
+                                                        <div class="user-menu">
+                                                            <div class="h-userprofileicon">
+                                                                <!-- <span>jh</span> -->
+                                                                <span class="profile_icon d-inline-flex">
+                                                                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                        <path d="M9 9C9.89002 9 10.76 8.73608 11.5001 8.24162C12.2401 7.74715 12.8169 7.04434 13.1575 6.22208C13.4981 5.39981 13.5872 4.49501 13.4135 3.6221C13.2399 2.74918 12.8113 1.94736 12.182 1.31802C11.5526 0.688685 10.7508 0.260102 9.87791 0.0864683C9.00499 -0.0871652 8.10019 0.00194979 7.27792 0.342544C6.45566 0.683138 5.75285 1.25991 5.25839 1.99994C4.76392 2.73996 4.5 3.60999 4.5 4.5C4.50119 5.69311 4.97568 6.83701 5.81934 7.68067C6.66299 8.52432 7.80689 8.99881 9 9ZM9 1.5C9.59334 1.5 10.1734 1.67595 10.6667 2.00559C11.1601 2.33524 11.5446 2.80377 11.7716 3.35195C11.9987 3.90013 12.0581 4.50333 11.9424 5.08527C11.8266 5.66722 11.5409 6.20177 11.1213 6.62132C10.7018 7.04088 10.1672 7.3266 9.58527 7.44236C9.00333 7.55811 8.40013 7.4987 7.85195 7.27164C7.30377 7.04458 6.83524 6.66006 6.50559 6.16671C6.17595 5.67337 6 5.09335 6 4.5C6 3.70435 6.31607 2.94129 6.87868 2.37868C7.44129 1.81607 8.20435 1.5 9 1.5Z" fill="#050529"/>
+                                                                        <path d="M9.00098 10.4994C7.21137 10.5014 5.49564 11.2132 4.2302 12.4786C2.96476 13.7441 2.25296 15.4598 2.25098 17.2494C2.25098 17.4483 2.32999 17.6391 2.47065 17.7797C2.6113 17.9204 2.80206 17.9994 3.00098 17.9994C3.19989 17.9994 3.39065 17.9204 3.53131 17.7797C3.67196 17.6391 3.75098 17.4483 3.75098 17.2494C3.75098 15.857 4.3041 14.5216 5.28867 13.5371C6.27323 12.5525 7.60859 11.9994 9.00098 11.9994C10.3934 11.9994 11.7287 12.5525 12.7133 13.5371C13.6979 14.5216 14.251 15.857 14.251 17.2494C14.251 17.4483 14.33 17.6391 14.4706 17.7797C14.6113 17.9204 14.8021 17.9994 15.001 17.9994C15.1999 17.9994 15.3907 17.9204 15.5313 17.7797C15.672 17.6391 15.751 17.4483 15.751 17.2494C15.749 15.4598 15.0372 13.7441 13.7718 12.4786C12.5063 11.2132 10.7906 10.5014 9.00098 10.4994Z" fill="#050529"/>
+                                                                    </svg>
+                                                                </span>
+                                                                <!-- <img src="assets/images/h-user-img.jpg" alt="#"> -->
+                                                            </div>
+                                                            <div class="h-admin-info">
+                                                                <span class="ellipsis-1">Jon Hardy</span>
+                                                                <span>+61 521 412 950</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <!-- Plan Details -->
+                                                        <div class="tp-plan-list">
+                                                            <!-- 1. CANCELLED -->
+                                                            <div class="tp-plan-card is-cancelled">
+                                                                <div class="tp-plan-head">
+                                                                    <span class="tp-plan-name">Text Play Pro</span>
+                                                                    <span class="tp-plan-badge">Cancelled</span>
+                                                                </div>
+                                                                <div class="tp-plan-price">
+                                                                    <span class="tp-plan-amount">$2.99</span>
+                                                                    <span class="tp-plan-cycle">/month</span>
+                                                                </div>
+                                                                <p class="tp-plan-desc">Enjoy your premium Text Play experience.</p>
+                                                                <div class="tp-plan-divider"></div>
+                                                                <div class="tp-plan-meta">
+                                                                    <span class="tp-plan-meta-label">Access Ends On</span>
+                                                                    <span class="tp-plan-meta-value">January 23, 2027</span>
+                                                                </div>
+                                                                <div class="tp-plan-notice">
+                                                                    Cancellation scheduled - you keep full Pro access until <strong>January 23, 2027</strong>.
+                                                                </div>
+                                                                <button type="button" class="btn btn-border green-fill tp-plan-btn">Upgrade to Pro</button>
+                                                            </div>
+
+                                                            <!-- 2. FREE PLAN -->
+                                                            <div class="tp-plan-card is-free d-none">
+                                                                <div class="tp-plan-head">
+                                                                    <span class="tp-plan-name">Text Play Free Plan</span>
+                                                                    <span class="tp-plan-badge">Free Plan</span>
+                                                                </div>
+                                                                <div class="tp-plan-price">
+                                                                    <span class="tp-plan-amount">$0.00</span>
+                                                                    <span class="tp-plan-cycle">/forever</span>
+                                                                </div>
+                                                                <p class="tp-plan-desc">You're currently enjoying the essential Text Play experience.</p>
+                                                                <button type="button" class="btn btn-border green-fill tp-plan-btn">Upgrade to Pro</button>
+                                                            </div>
+
+                                                            <!-- 3. ACTIVE -->
+                                                            <div class="tp-plan-card is-active d-none">
+                                                                <div class="tp-plan-head">
+                                                                    <span class="tp-plan-name">Text Play Pro</span>
+                                                                    <span class="tp-plan-badge">Active</span>
+                                                                </div>
+                                                                <div class="tp-plan-price">
+                                                                    <span class="tp-plan-amount">$2.99</span>
+                                                                    <span class="tp-plan-cycle">/month</span>
+                                                                </div>
+                                                                <p class="tp-plan-desc">Enjoy your premium Text Play experience.</p>
+                                                                <div class="tp-plan-divider"></div>
+                                                                <div class="tp-plan-meta">
+                                                                    <span class="tp-plan-meta-label">Plan Ends on</span>
+                                                                    <span class="tp-plan-meta-value">January 23, 2027</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <a class="dropdown-item p-0" data-bs-toggle="modal" data-bs-target="#editProfileModal">
+                                                            <span class="icon">
+                                                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                    <path d="M9.00098 9C9.89099 9 10.761 8.73608 11.501 8.24162C12.2411 7.74715 12.8178 7.04434 13.1584 6.22208C13.499 5.39981 13.5881 4.49501 13.4145 3.6221C13.2409 2.74918 12.8123 1.94736 12.183 1.31802C11.5536 0.688685 10.7518 0.260102 9.87888 0.0864683C9.00597 -0.0871652 8.10117 0.00194979 7.2789 0.342544C6.45663 0.683138 5.75383 1.25991 5.25936 1.99994C4.7649 2.73996 4.50098 3.60999 4.50098 4.5C4.50217 5.69311 4.97666 6.83701 5.82031 7.68067C6.66397 8.52432 7.80787 8.99881 9.00098 9ZM9.00098 1.5C9.59432 1.5 10.1743 1.67595 10.6677 2.00559C11.161 2.33524 11.5456 2.80377 11.7726 3.35195C11.9997 3.90013 12.0591 4.50333 11.9433 5.08527C11.8276 5.66722 11.5419 6.20177 11.1223 6.62132C10.7027 7.04088 10.1682 7.3266 9.58625 7.44236C9.0043 7.55811 8.4011 7.4987 7.85293 7.27164C7.30475 7.04458 6.83621 6.66006 6.50657 6.16671C6.17692 5.67337 6.00098 5.09335 6.00098 4.5C6.00098 3.70435 6.31705 2.94129 6.87966 2.37868C7.44227 1.81607 8.20533 1.5 9.00098 1.5Z" fill="white"/>
+                                                                    <path d="M9 10.4994C7.2104 10.5014 5.49466 11.2132 4.22922 12.4786C2.96378 13.7441 2.25199 15.4598 2.25 17.2494C2.25 17.4483 2.32902 17.6391 2.46967 17.7797C2.61032 17.9204 2.80109 17.9994 3 17.9994C3.19891 17.9994 3.38968 17.9204 3.53033 17.7797C3.67098 17.6391 3.75 17.4483 3.75 17.2494C3.75 15.857 4.30312 14.5216 5.28769 13.5371C6.27226 12.5525 7.60761 11.9994 9 11.9994C10.3924 11.9994 11.7277 12.5525 12.7123 13.5371C13.6969 14.5216 14.25 15.857 14.25 17.2494C14.25 17.4483 14.329 17.6391 14.4697 17.7797C14.6103 17.9204 14.8011 17.9994 15 17.9994C15.1989 17.9994 15.3897 17.9204 15.5303 17.7797C15.671 17.6391 15.75 17.4483 15.75 17.2494C15.748 15.4598 15.0362 13.7441 13.7708 12.4786C12.5053 11.2132 10.7896 10.5014 9 10.4994Z" fill="white"/>
+                                                                </svg>
+                                                            </span>
+                                                            Edit Profile
+                                                        </a>
+                                                    </li>
+
+                                                    <li>
+                                                        <a class="dropdown-item p-0" data-bs-toggle="modal" data-bs-target="#logoutModal">
+                                                            <span class="icon">
+                                                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                    <path d="M17.4373 8.43673H10.3125C10.002 8.43673 9.75 8.18474 9.75 7.87425C9.75 7.56376 10.002 7.31177 10.3125 7.31177H17.4373C17.7478 7.31177 17.9998 7.56376 17.9998 7.87425C17.9998 8.18474 17.7478 8.43673 17.4373 8.43673Z" fill="white"/>
+                                                                    <path d="M14.6246 11.2497C14.5507 11.2498 14.4775 11.2353 14.4092 11.207C14.341 11.1787 14.2791 11.1371 14.227 11.0847C14.0073 10.8649 14.0073 10.5087 14.227 10.2889L16.642 7.87406L14.227 5.45908C14.0073 5.23936 14.0073 4.88313 14.227 4.66341C14.4468 4.44355 14.8031 4.44355 15.0228 4.66341L17.8352 7.47582C18.0549 7.69554 18.0549 8.05177 17.8352 8.27149L15.0228 11.0839C14.9707 11.1365 14.9087 11.1783 14.8403 11.2068C14.7719 11.2352 14.6986 11.2498 14.6246 11.2497ZM5.99987 17.9995C5.83935 17.9995 5.68705 17.977 5.53487 17.9297L1.02143 16.426C0.407273 16.2115 0 15.6392 0 14.9996V1.5C0 0.672765 0.672765 0 1.5 0C1.66038 0 1.81271 0.0224993 1.965 0.0697479L6.47829 1.57348C7.09256 1.78796 7.49973 2.36021 7.49973 2.99986V16.4995C7.49973 17.3267 6.8271 17.9995 5.99987 17.9995ZM1.5 1.12497C1.29375 1.12497 1.12497 1.29371 1.12497 1.5V14.9996C1.12497 15.1593 1.23219 15.3077 1.38518 15.361L5.87749 16.858C5.90976 16.8685 5.95181 16.8745 5.99987 16.8745C6.20612 16.8745 6.37476 16.7057 6.37476 16.4995V2.99986C6.37476 2.84015 6.26754 2.69169 6.11454 2.63843L1.62224 1.14145C1.58996 1.13101 1.54792 1.12497 1.5 1.12497Z" fill="white"/>
+                                                                    <path d="M11.4371 5.99987C11.1266 5.99987 10.8746 5.74787 10.8746 5.43738V2.06248C10.8746 1.5457 10.454 1.12497 9.93723 1.12497H1.49998C1.18949 1.12497 0.9375 0.872974 0.9375 0.562483C0.9375 0.251992 1.18949 0 1.49998 0H9.93723C11.075 0 11.9996 0.924757 11.9996 2.06248V5.43738C11.9996 5.74787 11.7476 5.99987 11.4371 5.99987ZM9.93723 15.7495H6.93723C6.62674 15.7495 6.37474 15.4975 6.37474 15.187C6.37474 14.8766 6.62674 14.6246 6.93723 14.6246H9.93723C10.454 14.6246 10.8746 14.2038 10.8746 13.687V10.3121C10.8746 10.0017 11.1266 9.74966 11.4371 9.74966C11.7476 9.74966 11.9996 10.0017 11.9996 10.3121V13.687C11.9996 14.8248 11.075 15.7495 9.93723 15.7495Z" fill="white"/>
+                                                                </svg>
+                                                            </span>
+                                                            Log Out
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                            <!-- end -->
+
+
                                             <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
                                                 <span class="icon-bar"></span>
                                                 <span class="icon-bar"></span>
@@ -66,7 +195,134 @@
                                                         <a href="#" class="app-img-wp"><img src="https://textplayapp.com/wp-content/themes/textplayapptheme/assets/images/app-strore.svg" alt="#"></a>
                                                         <a href="#" class="app-img-wp"><img src="https://textplayapp.com/wp-content/themes/textplayapptheme/assets/images/google-pay.svg" alt="#"></a>
                                                     </div>
-                                                    <button class="btn btn-border green-fill h-login-btn d-lg-inline-block d-none" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+                                                    <!-- <button class="btn btn-border green-fill h-login-btn d-lg-inline-block d-none" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button> -->
+
+                                                    <!-- After login user profile dropdown -->  
+                                                    <li class="ha-dropdown-main ad-dropdown-main nav-item dropdown d-lg-inline-block d-none">
+                                                        <a class="ha-dropdown-click dropdown-toggle" href="#" id="userDropdown" role="button"
+                                                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                                                            <div class="user-menu">
+                                                                <div class="h-userprofileicon">
+                                                                    <!-- <span>jh</span> -->
+                                                                    <span class="profile_icon d-inline-flex">
+                                                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                            <path d="M9 9C9.89002 9 10.76 8.73608 11.5001 8.24162C12.2401 7.74715 12.8169 7.04434 13.1575 6.22208C13.4981 5.39981 13.5872 4.49501 13.4135 3.6221C13.2399 2.74918 12.8113 1.94736 12.182 1.31802C11.5526 0.688685 10.7508 0.260102 9.87791 0.0864683C9.00499 -0.0871652 8.10019 0.00194979 7.27792 0.342544C6.45566 0.683138 5.75285 1.25991 5.25839 1.99994C4.76392 2.73996 4.5 3.60999 4.5 4.5C4.50119 5.69311 4.97568 6.83701 5.81934 7.68067C6.66299 8.52432 7.80689 8.99881 9 9ZM9 1.5C9.59334 1.5 10.1734 1.67595 10.6667 2.00559C11.1601 2.33524 11.5446 2.80377 11.7716 3.35195C11.9987 3.90013 12.0581 4.50333 11.9424 5.08527C11.8266 5.66722 11.5409 6.20177 11.1213 6.62132C10.7018 7.04088 10.1672 7.3266 9.58527 7.44236C9.00333 7.55811 8.40013 7.4987 7.85195 7.27164C7.30377 7.04458 6.83524 6.66006 6.50559 6.16671C6.17595 5.67337 6 5.09335 6 4.5C6 3.70435 6.31607 2.94129 6.87868 2.37868C7.44129 1.81607 8.20435 1.5 9 1.5Z" fill="#050529"/>
+                                                                            <path d="M9.00098 10.4994C7.21137 10.5014 5.49564 11.2132 4.2302 12.4786C2.96476 13.7441 2.25296 15.4598 2.25098 17.2494C2.25098 17.4483 2.32999 17.6391 2.47065 17.7797C2.6113 17.9204 2.80206 17.9994 3.00098 17.9994C3.19989 17.9994 3.39065 17.9204 3.53131 17.7797C3.67196 17.6391 3.75098 17.4483 3.75098 17.2494C3.75098 15.857 4.3041 14.5216 5.28867 13.5371C6.27323 12.5525 7.60859 11.9994 9.00098 11.9994C10.3934 11.9994 11.7287 12.5525 12.7133 13.5371C13.6979 14.5216 14.251 15.857 14.251 17.2494C14.251 17.4483 14.33 17.6391 14.4706 17.7797C14.6113 17.9204 14.8021 17.9994 15.001 17.9994C15.1999 17.9994 15.3907 17.9204 15.5313 17.7797C15.672 17.6391 15.751 17.4483 15.751 17.2494C15.749 15.4598 15.0372 13.7441 13.7718 12.4786C12.5063 11.2132 10.7906 10.5014 9.00098 10.4994Z" fill="#050529"/>
+                                                                        </svg>
+                                                                    </span>
+                                                                    <!-- <img src="https://mockmind-api.uifaces.co/content/human/219.jpg" alt="#"> -->
+
+                                                                </div>
+                                                                <div class="h-admin-info">
+                                                                    <span class="ellipsis-1">Jon Hardy</span>
+                                                                    <span>+61 521 412 950</span>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+                                                            <li>
+                                                                <div class="user-menu">
+                                                                    <div class="h-userprofileicon">
+                                                                        <!-- <span>jh</span> -->
+                                                                        <span class="profile_icon d-inline-flex">
+                                                                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                                <path d="M9 9C9.89002 9 10.76 8.73608 11.5001 8.24162C12.2401 7.74715 12.8169 7.04434 13.1575 6.22208C13.4981 5.39981 13.5872 4.49501 13.4135 3.6221C13.2399 2.74918 12.8113 1.94736 12.182 1.31802C11.5526 0.688685 10.7508 0.260102 9.87791 0.0864683C9.00499 -0.0871652 8.10019 0.00194979 7.27792 0.342544C6.45566 0.683138 5.75285 1.25991 5.25839 1.99994C4.76392 2.73996 4.5 3.60999 4.5 4.5C4.50119 5.69311 4.97568 6.83701 5.81934 7.68067C6.66299 8.52432 7.80689 8.99881 9 9ZM9 1.5C9.59334 1.5 10.1734 1.67595 10.6667 2.00559C11.1601 2.33524 11.5446 2.80377 11.7716 3.35195C11.9987 3.90013 12.0581 4.50333 11.9424 5.08527C11.8266 5.66722 11.5409 6.20177 11.1213 6.62132C10.7018 7.04088 10.1672 7.3266 9.58527 7.44236C9.00333 7.55811 8.40013 7.4987 7.85195 7.27164C7.30377 7.04458 6.83524 6.66006 6.50559 6.16671C6.17595 5.67337 6 5.09335 6 4.5C6 3.70435 6.31607 2.94129 6.87868 2.37868C7.44129 1.81607 8.20435 1.5 9 1.5Z" fill="#050529"/>
+                                                                                <path d="M9.00098 10.4994C7.21137 10.5014 5.49564 11.2132 4.2302 12.4786C2.96476 13.7441 2.25296 15.4598 2.25098 17.2494C2.25098 17.4483 2.32999 17.6391 2.47065 17.7797C2.6113 17.9204 2.80206 17.9994 3.00098 17.9994C3.19989 17.9994 3.39065 17.9204 3.53131 17.7797C3.67196 17.6391 3.75098 17.4483 3.75098 17.2494C3.75098 15.857 4.3041 14.5216 5.28867 13.5371C6.27323 12.5525 7.60859 11.9994 9.00098 11.9994C10.3934 11.9994 11.7287 12.5525 12.7133 13.5371C13.6979 14.5216 14.251 15.857 14.251 17.2494C14.251 17.4483 14.33 17.6391 14.4706 17.7797C14.6113 17.9204 14.8021 17.9994 15.001 17.9994C15.1999 17.9994 15.3907 17.9204 15.5313 17.7797C15.672 17.6391 15.751 17.4483 15.751 17.2494C15.749 15.4598 15.0372 13.7441 13.7718 12.4786C12.5063 11.2132 10.7906 10.5014 9.00098 10.4994Z" fill="#050529"/>
+                                                                            </svg>
+                                                                        </span>
+                                                                        <!-- <img src="https://mockmind-api.uifaces.co/content/human/219.jpg" alt="#"> -->
+                                                                    </div>
+                                                                    <div class="h-admin-info">
+                                                                        <span class="ellipsis-1">Jon Hardy</span>
+                                                                        <span>+61 521 412 950</span>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li>
+                                                                <!-- Plan Details -->
+                                                                <div class="tp-plan-list">
+                                                                    <!-- 1. CANCELLED -->
+                                                                    <div class="tp-plan-card is-cancelled">
+                                                                        <div class="tp-plan-head">
+                                                                            <span class="tp-plan-name">Text Play Pro</span>
+                                                                            <span class="tp-plan-badge">Cancelled</span>
+                                                                        </div>
+                                                                        <div class="tp-plan-price">
+                                                                            <span class="tp-plan-amount">$2.99</span>
+                                                                            <span class="tp-plan-cycle">/month</span>
+                                                                        </div>
+                                                                        <p class="tp-plan-desc">Enjoy your premium Text Play experience.</p>
+                                                                        <div class="tp-plan-divider"></div>
+                                                                        <div class="tp-plan-meta">
+                                                                            <span class="tp-plan-meta-label">Access Ends On</span>
+                                                                            <span class="tp-plan-meta-value">January 23, 2027</span>
+                                                                        </div>
+                                                                        <div class="tp-plan-notice">
+                                                                            Cancellation scheduled - you keep full Pro access until <strong>January 23, 2027</strong>.
+                                                                        </div>
+                                                                        <button type="button" class="btn btn-border green-fill tp-plan-btn">Upgrade to Pro</button>
+                                                                    </div>
+
+                                                                    <!-- 2. FREE PLAN -->
+                                                                    <div class="tp-plan-card is-free  d-none">
+                                                                        <div class="tp-plan-head">
+                                                                            <span class="tp-plan-name">Text Play Free Plan</span>
+                                                                            <span class="tp-plan-badge">Free Plan</span>
+                                                                        </div>
+                                                                        <div class="tp-plan-price">
+                                                                            <span class="tp-plan-amount">$0.00</span>
+                                                                            <span class="tp-plan-cycle">/forever</span>
+                                                                        </div>
+                                                                        <p class="tp-plan-desc">You're currently enjoying the essential Text Play experience.</p>
+                                                                        <button type="button" class="btn btn-border green-fill tp-plan-btn">Upgrade to Pro</button>
+                                                                    </div>
+
+                                                                    <!-- 3. ACTIVE -->
+                                                                    <div class="tp-plan-card is-active d-none">
+                                                                        <div class="tp-plan-head">
+                                                                            <span class="tp-plan-name">Text Play Pro</span>
+                                                                            <span class="tp-plan-badge">Active</span>
+                                                                        </div>
+                                                                        <div class="tp-plan-price">
+                                                                            <span class="tp-plan-amount">$2.99</span>
+                                                                            <span class="tp-plan-cycle">/month</span>
+                                                                        </div>
+                                                                        <p class="tp-plan-desc">Enjoy your premium Text Play experience.</p>
+                                                                        <div class="tp-plan-divider"></div>
+                                                                        <div class="tp-plan-meta">
+                                                                            <span class="tp-plan-meta-label">Plan Ends on</span>
+                                                                            <span class="tp-plan-meta-value">January 23, 2027</span>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li>
+                                                                <a class="dropdown-item p-0" data-bs-toggle="modal" data-bs-target="#editProfileModal">
+                                                                    <span class="icon">
+                                                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                            <path d="M9.00098 9C9.89099 9 10.761 8.73608 11.501 8.24162C12.2411 7.74715 12.8178 7.04434 13.1584 6.22208C13.499 5.39981 13.5881 4.49501 13.4145 3.6221C13.2409 2.74918 12.8123 1.94736 12.183 1.31802C11.5536 0.688685 10.7518 0.260102 9.87888 0.0864683C9.00597 -0.0871652 8.10117 0.00194979 7.2789 0.342544C6.45663 0.683138 5.75383 1.25991 5.25936 1.99994C4.7649 2.73996 4.50098 3.60999 4.50098 4.5C4.50217 5.69311 4.97666 6.83701 5.82031 7.68067C6.66397 8.52432 7.80787 8.99881 9.00098 9ZM9.00098 1.5C9.59432 1.5 10.1743 1.67595 10.6677 2.00559C11.161 2.33524 11.5456 2.80377 11.7726 3.35195C11.9997 3.90013 12.0591 4.50333 11.9433 5.08527C11.8276 5.66722 11.5419 6.20177 11.1223 6.62132C10.7027 7.04088 10.1682 7.3266 9.58625 7.44236C9.0043 7.55811 8.4011 7.4987 7.85293 7.27164C7.30475 7.04458 6.83621 6.66006 6.50657 6.16671C6.17692 5.67337 6.00098 5.09335 6.00098 4.5C6.00098 3.70435 6.31705 2.94129 6.87966 2.37868C7.44227 1.81607 8.20533 1.5 9.00098 1.5Z" fill="white"/>
+                                                                            <path d="M9 10.4994C7.2104 10.5014 5.49466 11.2132 4.22922 12.4786C2.96378 13.7441 2.25199 15.4598 2.25 17.2494C2.25 17.4483 2.32902 17.6391 2.46967 17.7797C2.61032 17.9204 2.80109 17.9994 3 17.9994C3.19891 17.9994 3.38968 17.9204 3.53033 17.7797C3.67098 17.6391 3.75 17.4483 3.75 17.2494C3.75 15.857 4.30312 14.5216 5.28769 13.5371C6.27226 12.5525 7.60761 11.9994 9 11.9994C10.3924 11.9994 11.7277 12.5525 12.7123 13.5371C13.6969 14.5216 14.25 15.857 14.25 17.2494C14.25 17.4483 14.329 17.6391 14.4697 17.7797C14.6103 17.9204 14.8011 17.9994 15 17.9994C15.1989 17.9994 15.3897 17.9204 15.5303 17.7797C15.671 17.6391 15.75 17.4483 15.75 17.2494C15.748 15.4598 15.0362 13.7441 13.7708 12.4786C12.5053 11.2132 10.7896 10.5014 9 10.4994Z" fill="white"/>
+                                                                        </svg>
+                                                                    </span>
+                                                                    Edit Profile
+                                                                </a>
+                                                            </li>
+
+                                                            <li>
+                                                                <a class="dropdown-item p-0" data-bs-toggle="modal" data-bs-target="#logoutModal">
+                                                                    <span class="icon">
+                                                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                            <path d="M17.4373 8.43673H10.3125C10.002 8.43673 9.75 8.18474 9.75 7.87425C9.75 7.56376 10.002 7.31177 10.3125 7.31177H17.4373C17.7478 7.31177 17.9998 7.56376 17.9998 7.87425C17.9998 8.18474 17.7478 8.43673 17.4373 8.43673Z" fill="white"/>
+                                                                            <path d="M14.6246 11.2497C14.5507 11.2498 14.4775 11.2353 14.4092 11.207C14.341 11.1787 14.2791 11.1371 14.227 11.0847C14.0073 10.8649 14.0073 10.5087 14.227 10.2889L16.642 7.87406L14.227 5.45908C14.0073 5.23936 14.0073 4.88313 14.227 4.66341C14.4468 4.44355 14.8031 4.44355 15.0228 4.66341L17.8352 7.47582C18.0549 7.69554 18.0549 8.05177 17.8352 8.27149L15.0228 11.0839C14.9707 11.1365 14.9087 11.1783 14.8403 11.2068C14.7719 11.2352 14.6986 11.2498 14.6246 11.2497ZM5.99987 17.9995C5.83935 17.9995 5.68705 17.977 5.53487 17.9297L1.02143 16.426C0.407273 16.2115 0 15.6392 0 14.9996V1.5C0 0.672765 0.672765 0 1.5 0C1.66038 0 1.81271 0.0224993 1.965 0.0697479L6.47829 1.57348C7.09256 1.78796 7.49973 2.36021 7.49973 2.99986V16.4995C7.49973 17.3267 6.8271 17.9995 5.99987 17.9995ZM1.5 1.12497C1.29375 1.12497 1.12497 1.29371 1.12497 1.5V14.9996C1.12497 15.1593 1.23219 15.3077 1.38518 15.361L5.87749 16.858C5.90976 16.8685 5.95181 16.8745 5.99987 16.8745C6.20612 16.8745 6.37476 16.7057 6.37476 16.4995V2.99986C6.37476 2.84015 6.26754 2.69169 6.11454 2.63843L1.62224 1.14145C1.58996 1.13101 1.54792 1.12497 1.5 1.12497Z" fill="white"/>
+                                                                            <path d="M11.4371 5.99987C11.1266 5.99987 10.8746 5.74787 10.8746 5.43738V2.06248C10.8746 1.5457 10.454 1.12497 9.93723 1.12497H1.49998C1.18949 1.12497 0.9375 0.872974 0.9375 0.562483C0.9375 0.251992 1.18949 0 1.49998 0H9.93723C11.075 0 11.9996 0.924757 11.9996 2.06248V5.43738C11.9996 5.74787 11.7476 5.99987 11.4371 5.99987ZM9.93723 15.7495H6.93723C6.62674 15.7495 6.37474 15.4975 6.37474 15.187C6.37474 14.8766 6.62674 14.6246 6.93723 14.6246H9.93723C10.454 14.6246 10.8746 14.2038 10.8746 13.687V10.3121C10.8746 10.0017 11.1266 9.74966 11.4371 9.74966C11.7476 9.74966 11.9996 10.0017 11.9996 10.3121V13.687C11.9996 14.8248 11.075 15.7495 9.93723 15.7495Z" fill="white"/>
+                                                                        </svg>
+                                                                    </span>
+                                                                    Log Out
+                                                                </a>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <!-- end -->
                                                 </div>
                                             </div>
                                         </div>
@@ -134,16 +390,6 @@
                                             <div class="tp-country phone-number-container">
                                                 <input id="phone" type="tel" inputmode="numeric" placeholder="Enter Mobile Number" class="form-control border w-100" pattern="[0-9]{10}" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
                                             </div>
-                                            <!-- <div class="tp-country phone-number-container">
-                                                <span class="tp-flag"></span>
-                                                <select name="country_code" class="tp-select" aria-label="Country code">
-                                                    <option value="+61" selected>+61</option>
-                                                    <option value="+64">+64</option>
-                                                </select>
-                                            </div>
-                                            <input type="tel" name="mobile" id="mobile" placeholder="Enter Mobile Number"
-                                                inputmode="numeric" required
-                                                oninput="this.value = this.value.replace(/[^0-9]/g, '')"> -->
                                         </div>
                                     </div>
 
@@ -261,7 +507,7 @@
                                     </div>
 
                                     <div class="form-btn-wrap">
-                                        <button type="submit" class="tp-btn btn btn-border green-fill w-100">Save Profile & Continue</button>
+                                        <a href="index.html" class="tp-btn btn btn-border green-fill w-100">Save Profile & Continue</a>
                                     </div>
                                 </form>
                             </div>
@@ -289,6 +535,60 @@
                         <div class="form-btn-wrap">
                             <button class="tp-btn btn btn-border cancle_btn w-100" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
                             <button type="submit" class="tp-btn btn btn-border green-fill w-100">Log Out</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Edit profile modal -->
+        <div class="modal fade modal_main common_modal editprofile" id="editProfileModal" tabindex="-1" aria-labelledby="editProfileModalLabel" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <div>
+                            <h1 class="modal-title text-white mb-0">Edit Profile</h1>
+                            <p class="mb-0">Update your personal details below.</p>
+                        </div>
+                    </div>
+                    <div class="modal-body">
+                        <div class="edit_profile_form login-modal">
+                            <form action="#" class="form_style">
+                                 <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <label for="firstName" class="form-label">First Name</label>
+                                        <input type="text" class="tp-input" id="firstName" name="first_name"
+                                             autocomplete="given-name" required value="John">
+                                        <span class="text-danger d-none">Please enter your first name</span> 
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <label for="lastName" class="form-label">Last Name</label>
+                                        <input type="text" class="tp-input" id="lastName" name="last_name"
+                                             autocomplete="family-name" required value="Hardy">
+                                        <small class="text-danger d-none">Please enter your last name</small>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="mobile" class="form-label">Mobile Number</label>
+
+                                        <div class="tp-phone number-main">
+                                            <div class="tp-country phone-number-container">
+                                                <input id="phone" type="tel" inputmode="numeric" value="974 521 963" class="form-control border w-100" pattern="[0-9]{10}" oninput="this.value = this.value.replace(/[^0-9]/g, '')" disabled>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="tp-input" id="email" name="email"
+                                            autocomplete="email" required value="johnhardy@gmail.com">
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="form-btn-wrap">
+                            <button class="tp-btn btn btn-border cancle_btn w-100" data-bs-dismiss="modal" aria-label="Close">Cancel</button>
+                            <button type="submit" class="tp-btn btn btn-border green-fill w-100">Save Updates</button>
                         </div>
                     </div>
                 </div>
@@ -1495,21 +1795,40 @@
     });
 </script>
 <script>
-    const input = document.querySelector("#phone");
-    const iti = window.intlTelInput(input, {
-        initialCountry: "au",        // Default: Australia
-        separateDialCode: true,
-        nationalMode: false,
-        onlyCountries: ["au", "nz"], // ONLY Australia and New Zealand
-        preferredCountries: [],
+    const phoneInstances = [];
+
+    document.querySelectorAll('.phone-number-container input[type="tel"]').forEach(function (input) {
+        const iti = window.intlTelInput(input, {
+            initialCountry: "au",        // Default: Australia
+            separateDialCode: true,
+            nationalMode: false,
+            onlyCountries: ["au", "nz"], // ONLY Australia and New Zealand
+            preferredCountries: [],
+        });
+
+        // Keep dropdown below the input on mobile (same as desktop)
+        if (iti.d.dropdownContainer === document.body) {
+            iti.d.dropdownContainer = null;
+            iti.k.appendChild(iti.m);
+        }
+        phoneInstances.push(iti);
     });
 
-    // Keep dropdown below the input on mobile (same as desktop)
-    if (iti.d.dropdownContainer === document.body) {
-        iti.d.dropdownContainer = null;
-        iti.k.appendChild(iti.m);
-        document.body.classList.remove("iti-mobile");
-    }
+    document.body.classList.remove("iti-mobile");
+</script>
+<script>
+    // Show body::after backdrop while user profile dropdown is open
+    document.querySelectorAll('.ha-dropdown-main').forEach(function (dropdown) {
+        dropdown.addEventListener('show.bs.dropdown', function () {
+            document.body.classList.add('dropdown-backdrop-open');
+        });
+
+        dropdown.addEventListener('hidden.bs.dropdown', function () {
+            if (!document.querySelector('.ha-dropdown-main .dropdown-menu.show')) {
+                document.body.classList.remove('dropdown-backdrop-open');
+            }
+        });
+    });
 </script>
 
 </html>

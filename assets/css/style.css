@@ -1146,13 +1146,23 @@ APP SHOWCASE SECTION
 .common_modal.modal_main .modal-header { border: none; padding: 0; }
 .common_modal.modal_main .modal-footer { display: block; border: none; padding: 40px 0 0; }
 .common_modal.modal_main .modal-footer .form-btn-wrap { display: flex; align-items: center; display: flex; align-items: center; gap: 10px; margin: 0; }
-.common_modal.modal_main .modal-footer .form-btn-wrap .btn { font-size: 18px; line-height: 1.2; }
+.common_modal.modal_main .modal-footer .form-btn-wrap .btn { font-size: 18px; line-height: 1.2; padding-right: 16px; padding-left: 16px;}
 .signout .modal-header { flex-direction: column; gap: 12px; }
 .signout .modal-content { text-align: center; justify-content: center; }
 .signout .modal-body { padding: 0; }
 .btn.cancle_btn { border-radius: 50px; background-color: #2B2B49; border-color: #2B2B49; }
 .btn.cancle_btn:hover { color: #07E992; }
 .btn.cancle_btn:hover::after { background: #06333F; }
+
+/* Edit profile modal */
+.common_modal.modal_main.editprofile .modal-body { padding: 30px 0 0; }
+.common_modal.modal_main.editprofile .modal-content p { font-size: 16px; color: #69697F; }
+.phone-number-container:has(#phone:disabled) #phone, .phone-number-container:has(#phone:disabled) .iti__flag-container, .phone-number-container:has(#phone:disabled) .iti__country-container { opacity: 0.5; }
+.phone-number-container:has(#phone:disabled) .iti__flag-container, .phone-number-container:has(#phone:disabled) .iti__country-container { pointer-events: none; }
+#phone:disabled { cursor: not-allowed; }
+body::after { content: ''; position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100vw; height: 100vh; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); background-color: rgba(255, 255, 255, 1%); z-index: 998; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.3s ease, visibility 0.3s ease; }
+body.dropdown-backdrop-open::after { opacity: 1; visibility: visible; }
+
 @media (max-width:1800px) {
 	.login-modal .tp-logo { max-width: 150px; }
 	.login-modal .tp-btn { padding: 12px 30px; font-size: 16px; }
@@ -1171,7 +1181,6 @@ APP SHOWCASE SECTION
 	.form_style .tp-terms input { width: 16px; height: 16px; border-radius: 3px; }
 	.code-input { max-width: 50px; height: 50px; font-size: 14px; border-radius: 8px; -webkit-border-radius: 8px; -moz-border-radius: 8px; -ms-border-radius: 8px; -o-border-radius: 8px; }
 	.login-modal .tp-input { padding: 14px; height: 50px; border-radius: 6px; }
-
 	.tp-icon { max-width: 60px; }
 }
 @media (max-width:1199px) {
@@ -1200,13 +1209,13 @@ APP SHOWCASE SECTION
 	/* common modal */
 	.common_modal.modal_main .modal-content { padding: 24px 16px; }
 	.common_modal.modal_main .modal-footer { padding: 30px 0 0; }
-	.common_modal.modal_main .modal-footer .form-btn-wrap .btn { font-size: 16px; padding: 14px 16px; }
+	.common_modal.modal_main .modal-footer .form-btn-wrap .btn { font-size: 16px; padding: 12px 16px; }
 	.common_modal.modal_main .modal-content p { font-size: 16px; }
 	.common_modal .logouticon { max-width: 80px; }
 }
 @media (max-width:575px) {
 
-	.modal_main .modal-dialog { padding: 0 16px; }
+	.modal_main .modal-dialog { padding: 0 8px; }
 	.login-modal .tp-logo { max-width: 130px; }
 	.tp-logo-mobile { padding: 22px 16px 0; }
 	.login-modal .tp-right { padding: 30px 16px 22px; }
