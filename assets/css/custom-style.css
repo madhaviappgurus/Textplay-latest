@@ -11,7 +11,7 @@
 .header-main .ha-dropdown-main .user-menu .h-admin-info .ellipsis-1 { white-space: normal; display: -webkit-box; }
 .header-main .ha-dropdown-main .user-menu .h-admin-info span { font-size: 14px; color: #fff; display: inline-block; width: 100%; font-weight: 500; text-transform: capitalize; letter-spacing: 0.2px; }
 .header-main .ha-dropdown-main .user-menu .h-admin-info span:last-child { color: #C0C0C9; font-weight: 400; font-size: 12px; margin-top: 3px; }
-.ha-dropdown-main ul.dropdown-menu { width: 100%; margin-top: 8px; box-shadow: 0px 0px 10px 0px rgba(7, 233, 146, 0.25); border: 1px solid #2B2B49; border-radius: 20px; padding: 24px; background: #151B29; min-width: 380px; }
+.ha-dropdown-main ul.dropdown-menu { width: 100%; margin-top: 8px; box-shadow: 0px 0px 10px 0px rgba(7, 233, 146, 0.25); border: 1px solid #2B2B49; border-radius: 20px; padding: 24px; background: #151B29; min-width: 380px; max-height: calc(100dvh - 90px); overflow-y: scroll;}
 .ha-dropdown-main .dropdown-menu-end li { margin-bottom: 16px !important; }
 .ha-dropdown-main .dropdown-menu-end li:last-child { margin-bottom: 0 !important; }
 .ha-dropdown-main .dropdown-menu-end .dropdown-item { margin: 0 !important; font-size: 16px !important; color: #fff !important; font-weight: 500 !important; display: flex !important; align-items: center !important; gap: 10px !important; cursor: pointer !important; }
@@ -84,5 +84,4 @@
 @media (max-width:360px) {
     .ha-dropdown-main ul.dropdown-menu { width: 290px; right: -40px; }
 }
-
 /* end */
