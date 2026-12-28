@@ -7,6 +7,7 @@
 .header-main .ha-dropdown-main .user-menu img, .header-main .ha-dropdown-main .user-menu .h-userprofileicon { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; object-position: center; display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; text-align: center; text-transform: uppercase; background-color: #07E992; color: #050529; font-weight: 600; font-size: 18px; -webkit-border-radius: 50%; -moz-border-radius: 50%; -ms-border-radius: 50%; -o-border-radius: 50%; }
 .header-main .ha-dropdown-main .user-menu .h-userprofileicon span { padding: 6px; }
 .header-main .ha-dropdown-main .user-menu .h-admin-info { display: flex; flex-wrap: wrap; max-width: 100px; padding-left: 10px; }
+.header-main .ha-dropdown-main .dropdown-menu-end .h-admin-info {max-width: max-content;}
 .ellipsis-1 { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; word-break: break-all; }
 .header-main .ha-dropdown-main .user-menu .h-admin-info .ellipsis-1 { white-space: normal; display: -webkit-box; }
 .header-main .ha-dropdown-main .user-menu .h-admin-info span { font-size: 14px; color: #fff; display: inline-block; width: 100%; font-weight: 500; text-transform: capitalize; letter-spacing: 0.2px; }
