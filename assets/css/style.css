@@ -1314,3 +1314,120 @@ body.dropdown-backdrop-open::after { opacity: 1; visibility: visible; }
 	.common_modal.modal_main .modal-footer .form-btn-wrap { flex-wrap: wrap; }
 	.common_modal.modal_main .modal-footer .form-btn-wrap .btn { padding: 12px 16px; }
 }
+
+/*===========================================================
+   subscription-sec CSS
+===========================================================*/
+:root { --green-v1:#07e992; --soft-v1:#b9bdc9; --muted-v1:#646979; --line-v1:rgba(255, 255, 255, .12); --panel-v1:#151b29; --grad-v1:linear-gradient(101deg, #079381 0%, #0d6c6b 17%, #144351 45%, #19193a 74%, #1b1a3b 100%); --col-v1:clamp(230px, 23.333%, 336px); }
+
+/*.pricing{display:flex;flex-direction:column;max-width:1536px;margin:0 auto;padding:91px 48px 90px}*/
+.subscription-sec .intro { font-size: 20px; margin: 10px 0 58px }
+.subscription-sec .m { display: none }
+.subscription-sec { padding-bottom: 80px; }
+
+/* ---------- Table: each row is a 3-column grid ---------- */
+.subscription-sec table, thead, tbody { display: block; width: 100% }
+.subscription-sec tr { display: grid; grid-template-columns: minmax(0, 1fr) var(--col-v1) var(--col-v1); align-items: center }
+.subscription-sec th, td { text-align: center; font-weight: 400; min-width: 0 }
+.subscription-sec th:first-child { text-align: left }
+
+/* plan header stays fixed at the top while scrolling (all screen sizes) */
+.subscription-sec thead { position: -webkit-sticky; position: sticky; top: 100px; z-index: 3; padding-top: calc(10px + env(safe-area-inset-top, 0px)); background: #1b2930; }
+.subscription-sec thead tr { min-height: 110px; border-radius: 24px; background: var(--grad-v1); padding: 20px 0 }
+.subscription-sec thead th:first-child { padding-left: 30px }
+.subscription-sec thead b { display: block; font-size: 18px; font-weight: 700; color: #fff }
+.subscription-sec thead b em { font-style: normal; color: var(--green-v1) }
+.subscription-sec thead b>span { font-weight: 400 }
+.subscription-sec thead b em.w { color: #fff }
+.subscription-sec thead small { display: block; margin-top: 4px; font-size: 16px; color: rgba(255, 255, 255, .55); padding: 0 8px }
+.subscription-sec .cat { height: 104px; padding-top: 40px; border-bottom: 1px solid var(--line-v1) }
+.subscription-sec .cat th { grid-column: 1/-1; display: flex; align-items: center; gap: 10px; padding-left: 30px; font-size: 20px; font-weight: 700; color: #fff }
+.subscription-sec svg { width: 28px; height: 28px; flex: none; }
+.subscription-sec .row { min-height: 59px; font-size: 17.5px; border-bottom: 1px solid var(--line-v1) }
+.subscription-sec tbody .row:last-child { border-bottom: 0 }
+.subscription-sec .row th { padding: 8px 16px 8px 85px; position: relative }
+.subscription-sec .row th::before { content: ""; position: absolute; left: 68px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: var(--green-v1) }
+.subscription-sec .row td { padding: 8px }
+.subscription-sec .free { color: var(--soft-v1) }
+.subscription-sec .off { color: var(--muted-v1) }
+.subscription-sec .pro { color: var(--green-v1); font-weight: 700 }
+.subscription-sec .tick::before { content: ""; display: inline-block; width: 6px; height: 12px; margin: 0 9px 1px 3px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg) }
+
+/* ---------- Buttons ---------- */
+.subscription-sec .actions { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 110px; margin-top: 40px; padding: 24px 30px; border-radius: 24px; background: #26e88c }
+.subscription-sec .promo h2 { font-size: 18px; color: #030917 }
+.subscription-sec .promo p { margin-top: 4px; font-size: 16px; color: #14603f }
+.subscription-sec .btn { display: flex; align-items: center; justify-content: center; flex: none; width: 260px; height: 46px; border-radius: 99px; font-size: 15px; font-weight: 700; text-decoration: none; transition: filter .2s }
+.subscription-sec .btn:hover { }
+.subscription-sec a:focus-visible { outline: 2px solid #fff; outline-offset: 3px }
+.subscription-sec .up { background: #fff; color: #030917 }
+.subscription-sec .stay { display: none }
+
+/* ---------- Essentials and notice ---------- */
+.subscription-sec .ess { margin-top: 30px; padding: 30px; border-radius: 30px; background: var(--panel-v1) }
+.subscription-sec .ess p { font-size: 16px; margin: 6px 0 20px }
+.subscription-sec ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 16px; list-style: none; font-size: 16px; color: var(--soft-v1) }
+.subscription-sec li { position: relative; padding-left: 30px }
+.subscription-sec li::before { content: ""; position: absolute; left: 6px; top: .25em; width: 5px; height: 10px; border: solid var(--green-v1); border-width: 0 2px 2px 0; transform: rotate(45deg) }
+.subscription-sec .note { display: flex; gap: 14px; margin-top: 30px; padding: 30px; border-left: 2px solid var(--green-v1); border-radius: 0 30px 30px 0; background: var(--panel-v1) }
+.subscription-sec .note p { font-size: 16px; margin-top: 8px }
+.subscription-sec .btn:hover { color: #07E992 !important; border-color: #07E992 !important; }
+
+/* ================= Tablet and mobile ================= */
+@media (max-width:991px) {
+  .subscription-sec .d { display: none }
+  .subscription-sec .m { display: inline }
+  .subscription-sec thead tr { grid-template-columns: 1fr 1fr; min-height: 126px; padding: 15px 0; align-items: start }
+  .subscription-sec thead th:first-child { display: none }
+  .subscription-sec thead b, thead b em { font-size: 16px; font-weight: 400; color: #fff }
+  .subscription-sec thead b>.price { display: block; font-size: 24px; font-weight: 700; color: var(--green-v1); margin-top: 2px }
+  .subscription-sec thead b .per { font-size: 14px; font-weight: 400; color: #fff }
+  .subscription-sec thead small { font-size: 13px; max-width: 170px; margin: 5px auto 0; line-height: 1.25 }
+
+  /* category cards */
+  .subscription-sec tbody { display: flex; flex-direction: column; margin-top: 15px; border: 1px solid var(--line-v1); border-radius: 16px; background: #0a1021; overflow: hidden }
+  .subscription-sec thead+tbody { margin-top: 20px }
+  .subscription-sec .cat { display: block; height: auto; padding: 0; order: 0 }
+  .subscription-sec .cat th { justify-content: center; height: 46px; padding: 0 10px; font-size: 16px; gap: 9px; text-align: center }
+  .subscription-sec .cat svg { width: 22px; height: 22px }
+  .subscription-sec .row { order: var(--o); grid-template-columns: 1fr 1fr; align-content: center; min-height: 81px; margin: 0 15px; padding: 12px 0; row-gap: 8px; font-size: 14px; border: 0; border-bottom: 1px solid var(--line-v1) }
+  .subscription-sec .row:last-child, tbody .row[style="--o:3"]:nth-child(3) { border-bottom: 0 }
+  .subscription-sec tbody:first-of-type .row[style="--o:2"] { border-bottom: 1px solid var(--line-v1) }
+  .subscription-sec .row th:first-child { grid-column: 1/-1; padding: 0; text-align: center; color: var(--muted-v1) }
+  .subscription-sec .row th::before, .tick::before { display: none }
+  .subscription-sec .row td { padding: 0 6px; font-weight: 500; overflow-wrap: anywhere }
+  .subscription-sec .row .free { color: #fff; border-right: 1px solid var(--line-v1) }
+  .subscription-sec .lc { text-transform: lowercase }
+  .subscription-sec .ess { order: 1; margin-top: 15px; padding: 0; border: 1px solid var(--line-v1); border-radius: 16px; background: #0a1021 }
+  .subscription-sec .ess h2 { font-size: 16px; padding: 12px 15px; border-bottom: 1px solid var(--line-v1) }
+  .subscription-sec .ess p { display: none }
+  .subscription-sec ul { grid-template-columns: 1fr; padding: 14px 12px; font-size: 14px }
+  .subscription-sec .note { order: 2; margin: 15px 0; padding: 16px; gap: 9px; border: 1px solid var(--line-v1); border-radius: 16px; background: #0a1021 }
+  .subscription-sec .note svg { width: 19px; height: 19px }
+  .subscription-sec .note h2 { font-size: 14px; font-weight: 500 }
+  .subscription-sec .note p { font-size: 12px; color: var(--muted-v1); margin-top: 4px }
+
+  /* sticky call-to-action bar */
+  .subscription-sec .actions { order: 3; position: -webkit-sticky; position: sticky; bottom: 0; z-index: 2; flex-direction: column; justify-content: flex-start; align-items: center; gap: 6px; min-height: 0; border-radius: 0; margin: 0px; padding: 16px 16px calc(12px + env(safe-area-inset-bottom, 0px)); border: 1px solid var(--line-v1); border-radius: 16px; }
+  .subscription-sec .btn { width: 100%; height: 48px; font-size: 16px; font-weight: 500 }
+  .subscription-sec .stay { display: flex; background: none; color: #07e992; height: 40px }
+  .subscription-sec .pricing table { margin-bottom: 20px; }
+  .subscription-sec .promo h2 { font-size: 16px; margin-bottom: 5px; }
+  .subscription-sec .promo p { font-size: 15px; line-height: 1.4; }
+}
+@media (max-width:340px) {
+  .subscription-sec .row td, ul { font-size: 13px }
+}
+@media (prefers-reduced-motion:reduce) {
+  .subscription-sec .btn { transition: none }
+}
+@media (max-width:1399px) {
+  .subscription-sec thead { top: 97px }
+}
+@media (max-width:1199px) {
+  .subscription-sec thead { top: 74px }
+}
+@media (max-width:991px) {
+  .subscription-sec thead { top: 69px }
+}
+.subscription-page { overflow-x: unset; }
